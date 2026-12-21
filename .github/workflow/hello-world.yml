@@ -1,0 +1,14 @@
+name: My First Worfflow
+
+on:
+  push:
+    branches:
+      - main
+
+job:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Say Hello
+        run: echo "Hello, Github Actions!"
